@@ -19,6 +19,8 @@
 
 ## [Функциональные требования:](Functional_requirements)
 
+## [Макет приложения:](Application layout)
+
 ## [Спецификация проекта:](Project_specification)
 
 ## [Дополнительная спецификация:](Additional_specification)
