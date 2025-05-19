@@ -2,7 +2,7 @@
 
 Добро пожаловать в вики репозитория для 9 лабораторной работы (Проектной). 
 
-[фото]()
+![лого](https://github.com/fpmi-tp2025/tpmp-gr9a-lab9-dead_end/blob/application_layout/logo.JPG)
 
 ## What do we have to do?
 
