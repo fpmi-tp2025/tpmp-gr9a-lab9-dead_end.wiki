@@ -19,7 +19,7 @@
 
 ## [Функциональные требования:](Functional_requirements)
 
-## [Макет приложения:](Application_layout)
+## [Макет интерфейса приложения:](Application_interface_layout)
 
 ## [Спецификация проекта:](Project_specification)
 
