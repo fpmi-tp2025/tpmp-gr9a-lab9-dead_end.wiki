@@ -21,11 +21,9 @@
 
 ## [Макет интерфейса приложения:](Application_interface_layout)
 
-## [Спецификация проекта:](Project_specification)
+## [Спецификация проекта и БД:](Project_specification_Database)
 
 ## [Дополнительная спецификация:](Additional_specification)
-
-## [Схема базы данных:](Database)
 
 ## [Презентация проекта:](Presentation)
 
