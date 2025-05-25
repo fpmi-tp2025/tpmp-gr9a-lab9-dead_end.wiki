@@ -7,3 +7,6 @@
 UIKit и SwiftUI.
 
 ### Для тестирования нашего приложения мы использовали XCTest!
+Пример тестирования представлен ниже, другие файлы вы можете найти в корне каталога.
+
+![tests](https://github.com/fpmi-tp2025/tpmp-gr9a-lab9-dead_end/blob/application_layout/tt.png)
