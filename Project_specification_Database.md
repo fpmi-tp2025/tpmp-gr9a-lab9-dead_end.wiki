@@ -1,5 +1,6 @@
-## Use-Case Diagram
+На данной странице представлены диаграммы проекта и DB!
 
+## Use-Case Diagram
 
 ![Use-Case](https://github.com/fpmi-tp2025/tpmp-gr9a-lab9-dead_end/blob/application_layout/Use-Case_Diagram.png)
 
